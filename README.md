@@ -1,0 +1,1 @@
+# shoporma.com
